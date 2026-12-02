@@ -102,3 +102,10 @@ dsh plugin --profile web add ./dsh-gh-installer
 ## 许可
 
 MIT
+
+
+## v0.5.0 更新
+
+- 已装过的插件不再重复安装：安装前按仓库名和 package.json 真实包名双重检查 profile 依赖，命中即跳过。
+- UI 改为两级页面：主页只有地址输入、状态和入口按钮；日志页单独放进度、摘要日志、详细日志、重试与清空。
+- 安装器按 package.json 的 files 字段下载必需文件，不再漏掉 index.js / lib / data / skills 等核心文件。

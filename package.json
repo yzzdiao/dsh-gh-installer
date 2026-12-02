@@ -1,6 +1,6 @@
 {
   "name": "dsh-gh-installer",
-  "version": "0.4.2",
+  "version": "0.5.0",
   "description": "在 dsh-go 手机 App 里粘贴 GitHub 地址即可安装 DSH 插件：镜像下载、打包、装进引擎，并显示实时进度与一键重启入口。",
   "license": "MIT",
   "author": "dsh-go community",
@@ -53,18 +53,52 @@
   },
   "dshGo": {
     "v": 1,
-    "title": { "zh": "GH 插件安装器", "en": "GH Plugin Installer" },
+    "title": {
+      "zh": "GH 插件安装器",
+      "en": "GH Plugin Installer"
+    },
     "icon": "download",
-    "wants": ["clipboard"],
+    "wants": [
+      "clipboard"
+    ],
     "contributes": {
       "composer.actions": [
-        { "id": "install", "label": { "zh": "装GH插件", "en": "Install GH" }, "icon": "download" }
+        {
+          "id": "install",
+          "label": {
+            "zh": "装GH插件",
+            "en": "Install GH"
+          },
+          "icon": "download"
+        }
       ],
       "composer.strip": [
-        { "id": "status", "icon": "download", "panel": "main" }
+        {
+          "id": "status",
+          "icon": "download",
+          "panel": "main"
+        }
       ],
       "panels": [
-        { "id": "main", "title": "GH 插件安装器", "icon": "download", "placement": ["session.tab", "features", "chat.panel"] }
+        {
+          "id": "main",
+          "title": "GH 插件安装器",
+          "icon": "download",
+          "placement": [
+            "session.tab",
+            "features",
+            "chat.panel"
+          ]
+        },
+        {
+          "id": "logs",
+          "title": "安装日志",
+          "icon": "list",
+          "placement": [
+            "session.tab",
+            "features"
+          ]
+        }
       ]
     }
   },
